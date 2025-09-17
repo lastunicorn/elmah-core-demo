@@ -1,16 +1,17 @@
-# ElmahCore Demo
+# ElmahCore Demo (with SQL Server)
 
 ## 1) Install NuGet Packages
 
 ```powershell
 Install-Package ElmahCore
+Install-Package ElmahCore.Sql
 ```
 
 ## 2) Setup Elmah
 
-Configure Elmah services.
+Configure Elmah services to write error logs into an SQL Server database. For other storage types see another branch.
 
-Add the Elmah middleware.
+Then, add the Elmah middleware.
 
 ```cs
 public static void Main(string[] args)
@@ -19,7 +20,7 @@ public static void Main(string[] args)
 
     builder.Services.AddElmah<XmlFileErrorLog>(options =>
     {
-        options.LogPath = "~/error-logs";
+        options.ConnectionString = "...";
     });
     
     ...
@@ -35,7 +36,7 @@ Just throw an exception from any endpoint of the application.
 ```csharp
 public IActionResult Test()
 {
-    throw new InvalidOperationException("Test");
+    throw new InvalidOperationException("The cake is a lie!");
 }
 ```
 

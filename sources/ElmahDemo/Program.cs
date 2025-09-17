@@ -1,3 +1,6 @@
+using ElmahCore;
+using ElmahCore.Mvc;
+
 namespace ElmahDemo;
 
 public static class Program
@@ -7,11 +10,16 @@ public static class Program
         var builder = WebApplication.CreateBuilder(args);
 
         // Add services to the container.
-
         builder.Services.AddControllers();
+
         // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
         builder.Services.AddEndpointsApiExplorer();
         builder.Services.AddSwaggerGen();
+
+        builder.Services.AddElmah<XmlFileErrorLog>(options =>
+        {
+            options.LogPath = "~/error-logs";
+        });
 
         var app = builder.Build();
 
@@ -26,6 +34,7 @@ public static class Program
 
         app.UseAuthorization();
 
+        app.UseElmah();
 
         app.MapControllers();
 

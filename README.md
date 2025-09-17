@@ -1,4 +1,4 @@
-# ElmahCore Demo
+# ElmahCore Demo (with XML Files)
 
 ## 1) Install NuGet Packages
 
@@ -6,9 +6,9 @@
 Install-Package ElmahCore
 ```
 
-## 2) Setup Elmah (XML Files)
+## 2) Setup Elmah
 
-Configure Elmah services to write error logs into XML files on disk. For an SQL Server example see another branch.
+Configure Elmah services to write error logs into XML files on disk. For a SQL Server example see another branch.
 
 Then, add the Elmah middleware.
 

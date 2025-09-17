@@ -1,4 +1,4 @@
-namespace ElmahCoreDemo;
+namespace DustInTheWind.ElmahCoreDemo;
 
 public static class Program
 {

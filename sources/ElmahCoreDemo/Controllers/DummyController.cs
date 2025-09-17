@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace ElmahCoreDemo.Controllers
+namespace DustInTheWind.ElmahCoreDemo.Controllers
 {
     [ApiController]
     [Route("[controller]")]

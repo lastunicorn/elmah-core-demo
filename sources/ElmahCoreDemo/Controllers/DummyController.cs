@@ -10,8 +10,6 @@ namespace DustInTheWind.ElmahCoreDemo.Controllers
         public IActionResult Get()
         {
             throw new NotImplementedException("The cake is a lie!");
-
-            return Content("The cake is a lie!");
         }
     }
 }

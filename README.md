@@ -6,11 +6,11 @@
 Install-Package ElmahCore
 ```
 
-## 2) Setup Elmah
+## 2) Setup Elmah (XML Files)
 
-Configure Elmah services.
+Configure Elmah services to write error logs into XML files on disk. For an SQL Server example see another branch.
 
-Add the Elmah middleware.
+Then, add the Elmah middleware.
 
 ```cs
 public static void Main(string[] args)
@@ -31,6 +31,13 @@ public static void Main(string[] args)
 ## 3) Throw an Exception
 
 Just throw an exception from any endpoint of the application.
+
+```csharp
+public IActionResult Test()
+{
+    throw new InvalidOperationException("The cake is a lie!");
+}
+```
 
 Call that endpoint.
 

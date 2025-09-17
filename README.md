@@ -2,7 +2,7 @@
 
 `ElmahCore` is a framework for logging errors in a ASP.NET Core application.
 
- \- https://github.com/ElmahCore/ElmahCore
+- https://github.com/ElmahCore/ElmahCore
 
 ## 1) Install NuGet Packages
 

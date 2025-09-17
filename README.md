@@ -1,5 +1,9 @@
 # ElmahCore Demo (with SQL Server)
 
+`ElmahCore` is a framework for logging errors in a ASP.NET Core application.
+
+- https://github.com/ElmahCore/ElmahCore
+
 ## 1) Install NuGet Packages
 
 ```powershell
@@ -51,3 +55,11 @@ Example:
 - `https://localhost:7055/elmah`
 
 The exception should be displayed in the Dashboard.
+
+---
+
+# Donations
+
+ If you like my work and want to support me, you can buy me a coffee:
+
+ [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Y8Y62EZ8H)

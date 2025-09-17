@@ -1,7 +1,7 @@
 using ElmahCore;
 using ElmahCore.Mvc;
 
-namespace ElmahDemo;
+namespace DustInTheWind.ElmahDemo;
 
 public static class Program
 {

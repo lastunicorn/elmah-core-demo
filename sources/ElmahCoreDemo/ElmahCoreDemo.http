@@ -1,0 +1,6 @@
+@ElmahCoreDemo_HostAddress = http://localhost:5082
+
+GET {{ElmahCoreDemo_HostAddress}}/dummy/
+Accept: application/json
+
+###

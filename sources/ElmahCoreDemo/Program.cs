@@ -1,4 +1,4 @@
-namespace ElmahDemo;
+namespace ElmahCoreDemo;
 
 public static class Program
 {

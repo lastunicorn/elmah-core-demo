@@ -9,7 +9,7 @@ namespace DustInTheWind.ElmahCoreDemo.Controllers
         [HttpGet]
         public IActionResult Get()
         {
-            return Content("The cake is a lie!");
+            return Content("... and then there will be cake.");
         }
     }
 }

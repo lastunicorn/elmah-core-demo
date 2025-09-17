@@ -1,5 +1,5 @@
-using ElmahCore;
 using ElmahCore.Mvc;
+using ElmahCore.Sql;
 
 namespace DustInTheWind.ElmahDemo;
 
@@ -16,9 +16,9 @@ public static class Program
         builder.Services.AddEndpointsApiExplorer();
         builder.Services.AddSwaggerGen();
 
-        builder.Services.AddElmah<XmlFileErrorLog>(options =>
+        builder.Services.AddElmah<SqlErrorLog>(options =>
         {
-            options.LogPath = "~/error-logs";
+            options.ConnectionString = "Data Source=localhost; Initial Catalog=ElmahDemo; Integrated Security=true; TrustServerCertificate=True";
         });
 
         var app = builder.Build();

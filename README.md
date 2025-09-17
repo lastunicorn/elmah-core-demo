@@ -32,6 +32,13 @@ public static void Main(string[] args)
 
 Just throw an exception from any endpoint of the application.
 
+```csharp
+public IActionResult Test()
+{
+    throw new InvalidOperationException("Test");
+}
+```
+
 Call that endpoint.
 
 ## 4) Open the Web Dashboard
